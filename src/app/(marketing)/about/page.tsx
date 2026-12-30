@@ -93,6 +93,20 @@ export default function AboutPage() {
       badgeStyle: 'bg-cyan-500/15 text-cyan-300 border border-cyan-500/40 shadow-[0_4px_15px_rgba(6,182,212,0.3)]',
       borderHover: 'group-hover:border-cyan-400'
     },
+    {
+      name: 'Faisal Salem',
+      role: 'HEAD OF LEGAL AFFAIRS & LEGAL COUNSEL',
+      titlePill: 'Legal Affairs',
+      image: '/faisal-salem.webp',
+      desc: 'Leading SafiPay legal affairs and advising on corporate governance, commercial agreements, and legal risk across the Safi ecosystem.',
+      badge: 'Legal Affairs',
+      focus: 'Legal Advisory • Governance • Contracts',
+      bioLink: '/about/faisal-salem',
+      accentGlow: 'from-violet-500/20 via-purple-500/10 to-transparent',
+      glowColor: 'rgba(139,92,246,0.25)',
+      badgeStyle: 'bg-violet-500/15 text-violet-300 border border-violet-500/40 shadow-[0_4px_15px_rgba(139,92,246,0.3)]',
+      borderHover: 'group-hover:border-violet-400'
+    },
   ];
 
   const subsidiaries = [
@@ -270,7 +284,7 @@ export default function AboutPage() {
           </div>
 
           {/* Unified 5-Column High-Aesthetic Executive Gallery */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6 sm:gap-7">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3 2xl:grid-cols-6 gap-6 sm:gap-7">
             {leadership.map((exec) => (
               <div
                 key={exec.name}
